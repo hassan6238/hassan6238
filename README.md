@@ -33,7 +33,7 @@ Previously a **Mitacs Globalink Research Intern at UQAC (Canada)**, where I desi
 | Project | Description | Tech |
 |---------|-------------|------|
 | **Unified ASCON + HDC Secure Edge AI Processor** *(NUST)* | Custom ISA processor: shared datapath for Ascon-128 AEAD (p[12]/p[6]), HDC encode→classify, full decrypt→infer→encrypt edge ROM; C drivers + QuestaSim goldens; Zynq-7020 @ 83 MHz | `SystemVerilog` `RISC-V` `ASCON` `HDC` `QuestaSim` `Python` `Vivado` |
-| [**HDC Accelerator**](https://github.com/hassan6238/HDC) | FPGA accelerators for hyperdimensional computing with dimension-reduced & D=1024 baselines on UCI HAR, PAMAP2, ISOLET | `VHDL` `SystemVerilog` `Vivado` `Python` |
+| [**HDC Accelerator (DIDE)**](https://github.com/hassan6238/HDC) | DIDE: lossless decision-invariant dim elimination + BRAM-free LUT-mux prototypes; UCI HAR, PAMAP2, ISOLET @ Artix-7 & Zynq-7020 | `VHDL` `SystemVerilog` `Vivado` `Python` |
 | [**SNN Accelerator**](https://github.com/Hassaan6238/SNN_accelerator) | RISC-V (SERV) interfaced with Spiking Neural Network accelerator | `SystemVerilog` `RISC-V` `C` |
 | [**Multicycle RISC-V Verification**](https://github.com/hassan6238/Multicycle-RISCV-Verification-) | UVM verification environment for open-source multicycle RISC-V core | `SystemVerilog` `UVM` |
 | [**AXI-Lite Master Verification**](https://github.com/hassan6238/AXI-Lite-Master-Verification) | Complete UVM testbench with constrained-random testing & functional coverage | `SystemVerilog` `UVM` |
@@ -76,6 +76,7 @@ Previously a **Mitacs Globalink Research Intern at UQAC (Canada)**, where I desi
 
 ## Publications & Manuscripts
 
+- **DIDE: Decision-Invariant Dimension Elimination for Efficient Hyperdimensional Computing on FPGA** *(Manuscript in Preparation)*
 - **LISA:** A Fully-Integer U-Net Accelerator for Real-Time Edge Segmentation *(Manuscript in Preparation)*
 - **High-Throughput Hardware Implementation of AES-GCM-SIV** *(Manuscript in Preparation)*
 - [**Scalable Hyperdimensional Computing Accelerator for Edge AI**](https://ieeexplore.ieee.org/document/11599584) *(IEEE Xplore)*
