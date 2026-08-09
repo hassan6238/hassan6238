@@ -18,7 +18,7 @@
 
 Electrical Engineering graduate from **NUST** (CGPA 3.88/4.00) with hands-on research in FPGA-based accelerators, RISC-V microarchitecture, and hardware security. Currently a **Hardware Design Engineer at InteliFPGA**, architecting encryption accelerators with modular arithmetic and transform-based datapaths.
 
-Previously a **Mitacs Globalink Research Intern at UQAC (Canada)**, where I designed a low-area HDC accelerator for edge AI with custom RISC-V ISA extensions.
+Previously a **Mitacs Globalink Research Intern at UQAC (Canada)**, where I designed a low-area HDC accelerator for edge AI with custom RISC-V ISA extensions. At **NUST**, I extended that line of work into a **unified ASCON-128 + HDC secure edge AI processor** with instruction-ROM firmware and FPGA implementation on Zynq-7020.
 
 ---
 
@@ -32,6 +32,7 @@ Previously a **Mitacs Globalink Research Intern at UQAC (Canada)**, where I desi
 
 | Project | Description | Tech |
 |---------|-------------|------|
+| **Unified ASCON + HDC Secure Edge AI Processor** *(NUST)* | Custom ISA processor: shared datapath for Ascon-128 AEAD (p[12]/p[6]), HDC encode→classify, full decrypt→infer→encrypt edge ROM; C drivers + QuestaSim goldens; Zynq-7020 @ 83 MHz | `SystemVerilog` `RISC-V` `ASCON` `HDC` `QuestaSim` `Python` `Vivado` |
 | [**HDC Accelerator**](https://github.com/hassan6238/HDC) | FPGA accelerators for hyperdimensional computing with dimension-reduced & D=1024 baselines on UCI HAR, PAMAP2, ISOLET | `VHDL` `SystemVerilog` `Vivado` `Python` |
 | [**SNN Accelerator**](https://github.com/Hassaan6238/SNN_accelerator) | RISC-V (SERV) interfaced with Spiking Neural Network accelerator | `SystemVerilog` `RISC-V` `C` |
 | [**Multicycle RISC-V Verification**](https://github.com/hassan6238/Multicycle-RISCV-Verification-) | UVM verification environment for open-source multicycle RISC-V core | `SystemVerilog` `UVM` |
@@ -46,6 +47,9 @@ Previously a **Mitacs Globalink Research Intern at UQAC (Canada)**, where I desi
 
 | Project | Link |
 |---------|------|
+| AES Hardware (RISC-V Integration) | [AES](https://github.com/Hassaan6238/AES) |
+| 4-bit Microprocessor Simulation | [MPS-assignment](https://github.com/Hassaan6238/MPS-assignment) |
+| FMCW Radar (Alt) | [FMCW-Radar](https://github.com/Hassaan6238/FMCW-Radar) |
 | Sync FIFO Verification | [FIFO-verification](https://github.com/hassan6238/FIFO-verification) |
 | AXI-4-Lite Verification | [AXI-4-Lite-Verification](https://github.com/Hassaan6238/AXI-4-Lite-Verification) |
 | Sort Algorithm (SystemVerilog) | [Sort-Algo-SV](https://github.com/Hassaan6238/Sort-Algo-SV) |
@@ -87,7 +91,7 @@ SystemVerilog · Verilog · VHDL · UVM · Cocotb
 
 **Architectures & Domains**
 ```
-RISC-V · Custom ISA Extensions · HDC · SNN · AES/PQC (Kyber) · GAN Accelerators · DSP
+RISC-V · Custom ISA Extensions · ASCON-128 · HDC · SNN · AES/PQC (Kyber) · GAN Accelerators · DSP
 ```
 
 **Tools & Platforms**
