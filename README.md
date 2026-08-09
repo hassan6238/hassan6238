@@ -74,7 +74,7 @@ Previously a **Mitacs Globalink Research Intern at UQAC (Canada)**, where I desi
 
 - **LISA:** A Fully-Integer U-Net Accelerator for Real-Time Edge Segmentation *(Manuscript in Preparation)*
 - **High-Throughput Hardware Implementation of AES-GCM-SIV** *(Manuscript in Preparation)*
-- **Scalable Hyperdimensional Computing Accelerator for Edge AI** *(Under Review)*
+- [**Scalable Hyperdimensional Computing Accelerator for Edge AI**](https://ieeexplore.ieee.org/document/11599584) *(IEEE Xplore)*
 
 ---
 
