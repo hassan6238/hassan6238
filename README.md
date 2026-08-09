@@ -77,7 +77,7 @@ Previously a **Mitacs Globalink Research Intern at UQAC (Canada)**, where I desi
 ## Publications & Manuscripts
 
 - **DIDE: Decision-Invariant Dimension Elimination for Efficient Hyperdimensional Computing on FPGA** *(Manuscript in Preparation)*
-- **LISA:** A Fully-Integer U-Net Accelerator for Real-Time Edge Segmentation *(Manuscript in Preparation)*
+- **LISA:** A Fully-Integer U-Net Accelerator for Real-Time Edge Segmentation *(Ready for Submission)*
 - **High-Throughput Hardware Implementation of AES-GCM-SIV** *(Manuscript in Preparation)*
 - [**Scalable Hyperdimensional Computing Accelerator for Edge AI**](https://ieeexplore.ieee.org/document/11599584) *(IEEE Xplore)*
 
