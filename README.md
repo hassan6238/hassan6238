@@ -2,13 +2,13 @@
 
 # Hassaan Ahmed
 
-### Hardware Design Engineer · FPGA & ASIC · Computer Architecture
+### CPU Architect · FPGA & ASIC · Computer Architecture
 
 [![Email](https://img.shields.io/badge/Email-hassaanahmed6238@gmail.com-EA4335?style=flat&logo=gmail&logoColor=white)](mailto:hassaanahmed6238@gmail.com)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Hassaan_Ahmed-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://linkedin.com/in/hassaan-ahmed)
 [![Portfolio](https://img.shields.io/badge/Portfolio-hassan6238.github.io/portfolio-6366f1?style=flat&logo=githubpages&logoColor=white)](https://hassan6238.github.io/portfolio/)
 
-*Designing domain-specific accelerators for edge AI, cryptography, and hyperdimensional computing on FPGA & ASIC platforms.*
+*Designing multi-core RISC-V processors and hardware accelerators for machine learning, cryptography, and embedded computing on FPGA & ASIC platforms.*
 
 </div>
 
@@ -16,15 +16,15 @@
 
 ## About Me
 
-Electrical Engineering graduate from **NUST** (CGPA 3.88/4.00) with hands-on research in FPGA-based accelerators, RISC-V microarchitecture, and hardware security. Currently a **Hardware Design Engineer at InteliFPGA**, architecting encryption accelerators with modular arithmetic and transform-based datapaths.
+Electrical Engineering graduate from **NUST** (CGPA 3.88/4.00) with hands-on research in FPGA-based accelerators, RISC-V microarchitecture, and hardware security. Currently a **CPU Architect at ChipXPRT**, extending a Linux-booting single-core RISC-V design to a multi-core processor with coherent L1/L2 caches.
 
-Previously a **Mitacs Globalink Research Intern at UQAC (Canada)**, where I designed a low-area HDC accelerator for edge AI with custom RISC-V ISA extensions. At **NUST**, I extended that line of work into a **unified ASCON-128 + HDC secure edge AI processor** with instruction-ROM firmware and FPGA implementation on Zynq-7020.
+Previously a **Hardware Design Engineer at InteliFPGA** and a **Mitacs Globalink Research Intern at UQAC (Canada)**, where I designed a low-area HDC accelerator for edge AI with custom RISC-V ISA extensions. At **NUST**, I extended that line of work into a **unified ASCON-128 + HDC secure edge AI processor** with instruction-ROM firmware and FPGA implementation on Zynq-7020.
 
 ---
 
 ## Research Interests
 
-`Domain-Specific Accelerators` · `Deep Learning Hardware` · `Computer Architecture` · `FPGA/ASIC Design` · `Hardware Security` · `Post-Quantum Cryptography`
+`FPGA-Based Computing Architectures` · `Computer Architecture` · `Hardware–Software Co-Design` · `Embedded Systems` · `ML Hardware Acceleration` · `FPGA/ASIC Design`
 
 ---
 
@@ -33,8 +33,7 @@ Previously a **Mitacs Globalink Research Intern at UQAC (Canada)**, where I desi
 | Project | Description | Tech |
 |---------|-------------|------|
 | **Unified ASCON + HDC Secure Edge AI Processor** *(NUST)* | Custom ISA processor: shared datapath for Ascon-128 AEAD (p[12]/p[6]), HDC encode→classify, full decrypt→infer→encrypt edge ROM; C drivers + QuestaSim goldens; Zynq-7020 @ 83 MHz | `SystemVerilog` `RISC-V` `ASCON` `HDC` `QuestaSim` `Python` `Vivado` |
-| [**HDC Accelerator (DIDE)**](https://github.com/hassan6238/HDC) | DIDE: lossless decision-invariant dim elimination + BRAM-free LUT-mux prototypes; UCI HAR, PAMAP2, ISOLET @ Artix-7 & Zynq-7020 | `VHDL` `SystemVerilog` `Vivado` `Python` |
-| [**SNN Accelerator**](https://github.com/Hassaan6238/SNN_accelerator) | RISC-V (SERV) interfaced with Spiking Neural Network accelerator | `SystemVerilog` `RISC-V` `C` |
+| **HDC Accelerator (DIDE)** | DIDE: lossless decision-invariant dim elimination + BRAM-free LUT-mux prototypes; UCI HAR, PAMAP2, ISOLET @ Artix-7 & Zynq-7020 | `VHDL` `SystemVerilog` `Vivado` `Python` |
 | [**Multicycle RISC-V Verification**](https://github.com/hassan6238/Multicycle-RISCV-Verification-) | UVM verification environment for open-source multicycle RISC-V core | `SystemVerilog` `UVM` |
 | [**AXI-Lite Master Verification**](https://github.com/hassan6238/AXI-Lite-Master-Verification) | Complete UVM testbench with constrained-random testing & functional coverage | `SystemVerilog` `UVM` |
 | [**Async FIFO Verification**](https://github.com/hassan6238/Async-Fifo-Verification) | CDC-safe dual-clock FIFO verification across variable clock ratios | `SystemVerilog` `UVM` |
@@ -47,7 +46,6 @@ Previously a **Mitacs Globalink Research Intern at UQAC (Canada)**, where I desi
 
 | Project | Link |
 |---------|------|
-| AES Hardware (RISC-V Integration) | [AES](https://github.com/Hassaan6238/AES) |
 | 4-bit Microprocessor Simulation | [MPS-assignment](https://github.com/Hassaan6238/MPS-assignment) |
 | FMCW Radar (Alt) | [FMCW-Radar](https://github.com/Hassaan6238/FMCW-Radar) |
 | Sync FIFO Verification | [FIFO-verification](https://github.com/hassan6238/FIFO-verification) |
@@ -65,10 +63,11 @@ Previously a **Mitacs Globalink Research Intern at UQAC (Canada)**, where I desi
 
 | Period | Role | Organization |
 |--------|------|--------------|
-| **Sep 2025 – Present** | Hardware Design Engineer | [InteliFPGA](https://intelifpga.com) *(Remote)* |
+| **Sep 2026 – Present** | CPU Architect | ChipXPRT, Islamabad |
+| **Sep 2025 – Aug 2026** | Hardware Design Engineer | [InteliFPGA](https://intelifpga.com) *(Remote)* |
 | **Jul – Sep 2025** | Research Intern (Mitacs) | [UQAC](https://www.uqac.ca), Canada |
 | **Jun 2024 – May 2025** | Junior Research Assistant | SoC Design Lab, NUST |
-| **Nov 2024 – May 2025** | Junior Research Assistant | SoC Design Lab, NUST *(AES-GCM-SIV)* |
+| **Nov 2024 – May 2025** | Junior Research Assistant | SoC Design Lab, NUST *(AES)* |
 | **Nov 2023 – Jan 2024** | Junior Research Assistant | ICD Lab, NUST *(Serial RISC-V)* |
 | **Jul – Aug 2023** | Summer Intern | SIGMA Lab, NUST |
 
@@ -76,10 +75,15 @@ Previously a **Mitacs Globalink Research Intern at UQAC (Canada)**, where I desi
 
 ## Publications & Manuscripts
 
-- **DIDE: Decision-Invariant Dimension Elimination for Efficient Hyperdimensional Computing on FPGA** *(Manuscript in Preparation)*
-- **LISA:** A Fully-Integer U-Net Accelerator for Real-Time Edge Segmentation *(Ready for Submission)*
-- **High-Throughput Hardware Implementation of AES-GCM-SIV** *(Manuscript in Preparation)*
-- [**Scalable Hyperdimensional Computing Accelerator for Edge AI**](https://ieeexplore.ieee.org/document/11599584) *(IEEE Xplore)*
+- **SPADE:** A Sampling-Optimized, PArallel, Dual-Clock Acceleration Engine for PASTA-4 Hybrid Homomorphic Encryption (HHE) *(Under Review, IEEE TCAS-II)*
+- **LISA:** A Fully-Integer U-Net Accelerator for Real-Time Edge Segmentation *(Under Review)*
+- **FuseNTT:** An FPGA Accelerator for NTT/INTT in NTRU+ Post-Quantum Cryptography *(Under Review, IEEE TCAS-I)*
+- **High-Performance Hardware Implementation of Standardized AES Algorithms** *(Under Review, IEEE TCAD)*
+- **DIDE: Decision-Invariant Dimension Elimination for Efficient Hyperdimensional Computing on FPGA** *(Work in Progress)*
+- **Post-Quantum Cryptography: Kyber on FPGA** *(Work in Progress)*
+- **SafeMAYO:** A Unified Fault-Detecting FPGA Accelerator for MAYO Round-3 Signature *(In Preparation, IEEE TCAS-II)*
+- **High-Efficiency Hardware Encoding for Hyperdimensional Computing on FPGA** *(Accepted, IEEE Access)*
+- [**Scalable Hyperdimensional Computing Accelerator for Embedded Machine Learning Applications**](https://ieeexplore.ieee.org/document/11599584) *(IEEE Xplore)*
 
 ---
 
@@ -92,7 +96,8 @@ SystemVerilog · Verilog · VHDL · UVM · Cocotb
 
 **Architectures & Domains**
 ```
-RISC-V · Custom ISA Extensions · ASCON-128 · HDC · SNN · AES/PQC (Kyber) · GAN Accelerators · DSP
+RISC-V · Multi-Core & Cache Coherency (AMBA ACE) · Custom ISA Extensions · HDC · SNN · DSP
+ASCON-128 · AES · PQC (Kyber, NTRU+, MAYO) · Hybrid Homomorphic Encryption (PASTA-4)
 ```
 
 **Tools & Platforms**
